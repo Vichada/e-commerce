@@ -30,32 +30,32 @@ import CategoryComponent from '@/components/CategoryComponent.vue'
 import PromotionComponent from '@/components/PromotionComponent.vue'
 
 const categories = [
-  { title: 'Hamburger', image: '/src/assets/Hamburger.png', items: 14, color: '#F2FCE4' },
-  { title: 'Peach', image: '/src/assets/peach.png', items: 17, color: '#FFF3E0' },
-  { title: 'Organic Kiwi', image: '/src/assets/Organic_kiwi.png', items: 21, color: '#ECFFEC' },
-  { title: 'Red Apple', image: '/src/assets/Red_apple.png', items: 68, color: '#FEEFEA' },
-  { title: 'Snack', image: '/src/assets/snack.png', items: 34, color: '#FFF3EB' },
-  { title: 'Black Plum', image: '/src/assets/Black_plum.png', items: 25, color: '#FFF3FF' },
-  { title: 'Vegetables', image: '/src/assets/cabbage.png', items: 65, color: '#F2FCE4' },
-  { title: 'Headphone', image: '/src/assets/headphone.png', items: 33, color: '#FFFCEB' },
-  { title: 'Cake & Milk', image: '/src/assets/cake&milk.png', items: 54, color: '#F2FCE4' },
-  { title: 'Orange', image: '/src/assets/orange.png', items: 63, color: '#FFF3FF' },
+  { title: 'Hamburger', image: '/images/Hamburger.png', items: 14, color: '#F2FCE4' },
+  { title: 'Peach', image: '/images/Peach.png', items: 17, color: '#FFF3E0' },
+  { title: 'Organic Kiwi', image: '/images/Organic_Kiwi.png', items: 21, color: '#ECFFEC' },
+  { title: 'Red Apple', image: '/images/Red_Apple.png', items: 68, color: '#FEEFEA' },
+  { title: 'Snack', image: '/images/Snack.png', items: 34, color: '#FFF3EB' },
+  { title: 'Black Plum', image: '/images/Black_Plum.png', items: 25, color: '#FFF3FF' },
+  { title: 'Vegetables', image: '/images/Cabbage.png', items: 65, color: '#F2FCE4' },
+  { title: 'Headphone', image: '/images/Headphone.png', items: 33, color: '#FFFCEB' },
+  { title: 'Cake & Milk', image: '/images/Cake&Milk.png', items: 54, color: '#F2FCE4' },
+  { title: 'Orange', image: '/images/Orange.png', items: 63, color: '#FFF3FF' },
 ]
 
 const promotions = [
   {
     title: 'Everyday Fresh & Clean with Our Products',
-    image: '/src/assets/onion.jpg',
+    image: 'images/Onion.jpg',
     color: '#F0E8D5',
   },
   {
     title: 'Make your Breakfast Healthy and Easy',
-    image: '/src/assets/juice.png',
+    image: 'images/Juice.png',
     color: '#F3E8E8',
   },
   {
     title: 'The best Organic Products Online',
-    image: '/src/assets/vegetables.jpg',
+    image: 'images/Vegetables.jpg',
     color: '#E7EAF3',
   },
 ]
