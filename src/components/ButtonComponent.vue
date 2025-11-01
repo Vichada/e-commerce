@@ -1,5 +1,5 @@
 <template>
-  <button :style="{ backgroundColor: color }" class="button">
+  <button :style="{ backgroundColor: color }" class="button" @click="shopnow">
     {{ label }}
   </button>
 </template>
@@ -9,6 +9,10 @@ defineProps({
   label: String,
   color: String
 })
+
+const shopnow = () => {
+  alert("Let's shop now!")
+}
 </script>
 
 <style>
